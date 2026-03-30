@@ -1,0 +1,16 @@
+.mural {
+  width: 900px;
+  background-color: #ddd;
+  margin: 0 auto; 
+}
+
+.foto {
+  display: inline-block;
+  width: 160px;
+  padding: 20px;
+  border: 5px solid black;
+  background: white;
+}
+
+.foto img { width: 100%; 
+height: 200px} ;
